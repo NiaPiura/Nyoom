@@ -6,6 +6,6 @@ local original = type
 ---@return string? customType
 function type(value)
   local metatable = getmetatable(value)
-  if metatable and metatable.__name then return 'table', metatable.__name
+  if metatable and metatable.__name then return original(value), metatable.__name
   else return original(value) end
 end
