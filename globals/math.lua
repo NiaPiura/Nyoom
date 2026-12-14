@@ -21,6 +21,5 @@ end
 ---@param value number
 ---@return integer
 function math.round(value)
-  if value >= 0.5 then return math.ceil(value)
-  else return math.floor(value) end
+  return math.floor(value + 0.5)
 end
